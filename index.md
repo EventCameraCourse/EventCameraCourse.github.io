@@ -2,16 +2,17 @@
 layout: default
 title: Event Sensor Course
 ---
-
 <div class="headline">
   <a href="{{ site.baseurl | prepend: site.url }}/" class="no-underline headline-left">
+    <img src="{{ '/assets/favicon.svg' | relative_url }}"
+         alt="Logo"
+         class="headline-logo">
     Event Sensor Course
   </a>
 
-  <span  style="display:inline; " class= "headline-right">
-  <a href="https://u-aizu.ac.jp/">会津大学</a>  
+  <span class="headline-right">
+    <a href="https://u-aizu.ac.jp/">会津大学</a>
   </span>
-
 </div>
 
 
@@ -197,7 +198,7 @@ Students are encouraged to modify examples, perform their own experiments, and s
 
 ---
 
-##GitHub Workflow
+## GitHub Workflow
 
 Throughout the semester, students will
 
