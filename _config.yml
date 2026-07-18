@@ -1,13 +1,11 @@
-title: "Khanh's Homepage"
-url: "https://u-aizu.ac.jp"    # your domain
-baseurl: "/~khanh"            # "" if root domain
-redirect: "index_ja.html"
+title: "Event Sensor Course"
+url: "https://eventsensorcourse.github.io/"    # your domain
 
 author:
   name: Khanh N. Dang
   homepage: "https://www.e3computing.org/"
 
-year_from: 2022
+year_from: 2026
 
 # Exclude from processing.
 exclude:
