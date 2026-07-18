@@ -1,0 +1,26 @@
+title: "Khanh's Homepage"
+url: "https://u-aizu.ac.jp"    # your domain
+baseurl: "/~khanh"            # "" if root domain
+redirect: "index_ja.html"
+
+author:
+  name: Khanh N. Dang
+  homepage: "https://www.e3computing.org/"
+
+year_from: 2022
+
+# Exclude from processing.
+exclude:
+   - .sass-cache/
+   - .jekyll-cache/
+   - gemfiles/
+   - Gemfile
+   - Gemfile.lock
+   - node_modules/
+   - vendor/bundle/
+   - vendor/cache/
+   - vendor/gems/
+   - vendor/ruby/
+   - README.md
+   - Makefile
+
