@@ -11,6 +11,7 @@
 .headline a {
   display: inline-block;  
   color: #ff7f2a;
+  text-decoration: none;
 
 }
 

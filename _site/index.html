@@ -19,10 +19,12 @@
             <div class="content">
                 <div class="headline">
   <a href="http://localhost:4000/" class="no-underline headline-left">
-    <img src="/assets/favicon.svg" alt="Logo" class="headline-logo" />
     Event Sensor Course
   </a>
 
+  <span style="display:inline; " class="headline-right">
+  <a href="index_ja.html">🇯🇵</a>  
+  </span>
 
 </div>
 
@@ -30,14 +32,11 @@
 <img src="https://www.e3computing.org/assets/images/2026_first-dvs.gif" width="50%" alt="image" />
 </div>
 
-<h2 id="about">About</h2>
-<p>This is a hands-on course introducing event-based vision through practical experiments and projects using  event sensor.</p>
+<h2 id="overview">Overview</h2>
 
-<p>Unlike conventional cameras that capture complete image frames, <strong>event cameras</strong> record only changes in brightness, enabling extremely low latency, high dynamic range, and efficient sensing.</p>
+<p>This course introduces event-based vision using the OpenMV X320 event camera platform. Students will learn how event cameras differ from conventional frame-based cameras and develop real-time vision applications using MicroPython. Through a sequence of laboratory exercises, students will acquire skills in event stream acquisition, visualization, motion detection, object tracking, and embedded AI deployment.</p>
 
-<p>This course introduces the fundamentals of event-based vision through practical exercises and project-based learning. Students will learn how event cameras work, collect event streams, process event data, and develop their own event-driven applications.</p>
-
-<p>No prior knowledge of event cameras is required.</p>
+<p>The course emphasizes practical implementation, rapid prototyping, and project-based learning.</p>
 
 <h2 id="important-links">Important Links</h2>
 
@@ -46,64 +45,25 @@
   <li>UoA Course Catalog: <a href="https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/">https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/</a></li>
 </ul>
 
-<h2 id="course-information">Course Information</h2>
-
-<table>
-  <thead>
-    <tr>
-      <th>Item</th>
-      <th>Details</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Course</td>
-      <td>Event Camera Exploration</td>
-    </tr>
-    <tr>
-      <td>Credits</td>
-      <td>1</td>
-    </tr>
-    <tr>
-      <td>Format</td>
-      <td>Laboratory / Hands-on</td>
-    </tr>
-    <tr>
-      <td>Language</td>
-      <td>English</td>
-    </tr>
-    <tr>
-      <td>Duration</td>
-      <td>15 Weeks</td>
-    </tr>
-    <tr>
-      <td>Hardware</td>
-      <td>OpenMV X320 Event Camera</td>
-    </tr>
-    <tr>
-      <td>Programming</td>
-      <td>Python</td>
-    </tr>
-    <tr>
-      <td>Prerequisites</td>
-      <td>Basic programming knowledge</td>
-    </tr>
-  </tbody>
-</table>
-
 <h2 id="learning-outcomes">Learning Outcomes</h2>
 
-<p>After completing this course, students will be able to</p>
+<p>By the end of the course, students will be able to:</p>
 
-<ul>
-  <li>Understand the principles of event-based vision</li>
-  <li>Operate an OpenMV X320 event camera</li>
-  <li>Capture and visualize event streams</li>
-  <li>Process event data using Python</li>
-  <li>Implement simple event-based vision algorithms</li>
-  <li>Develop a complete event-camera application</li>
-  <li>Present and demonstrate a working project</li>
-</ul>
+<ol>
+  <li>Operate an OpenMV X320 event camera system.</li>
+  <li>Program event-based vision applications using MicroPython.</li>
+  <li>Process and visualize event streams.</li>
+  <li>Implement motion and gesture recognition systems.</li>
+  <li>Integrate event camera data with embedded AI algorithms.</li>
+  <li>Develop a complete event-driven vision prototype.</li>
+</ol>
+
+<h2 id="prerequisites">Prerequisites</h2>
+<ol>
+  <li>Basic Python programming (desired, will be covered)</li>
+  <li>Basic electronics knowledge (desired, will be covered)</li>
+  <li>No prior knowledge of computer vision is required</li>
+</ol>
 
 <h2 id="software">Software</h2>
 
@@ -111,16 +71,15 @@
 
 <ul>
   <li>Python</li>
-  <li>OpenMV IDE</li>
-  <li>Git</li>
-  <li>GitHub</li>
-  <li>Visual Studio Code (recommended)</li>
+  <li>OpenMV IDE: <a href="https://openmv.io/pages/download">https://openmv.io/pages/download</a>. For Windows user, portable ZIP file is also available.</li>
+  <li>Git &amp; GitHub: Please create an acount at <a href="https://github.com/">https://github.com/</a> using your university email. We will add you into the Github repository/organization.</li>
 </ul>
 
 <h2 id="hardware">Hardware</h2>
 
 <ul>
   <li>OpenMV X320 Event Camera</li>
+  <li>H7 Plus Development Board</li>
   <li>USB Cable</li>
   <li>PC (Windows, Linux, or macOS)</li>
 </ul>
@@ -138,12 +97,12 @@
   <tbody>
     <tr>
       <td>1</td>
-      <td>Introduction to Event Cameras</td>
-      <td>Camera demonstration</td>
+      <td>Week 0:  Foundations - Python and Basic Electronics (Preparatory Module)</td>
+      <td>-</td>
     </tr>
     <tr>
       <td>2</td>
-      <td>Hardware Setup</td>
+      <td>Week 1: Introduction and Setup</td>
       <td>Install software and connect the camera</td>
     </tr>
     <tr>
@@ -206,57 +165,14 @@
       <td>Project Development</td>
       <td>Final integration</td>
     </tr>
-    <tr>
-      <td>15</td>
-      <td>Project Demonstration</td>
-      <td>Presentation and demo</td>
-    </tr>
   </tbody>
 </table>
-
-<h2 id="repository-structure">Repository Structure</h2>
-
-<div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>.
-├── docs/
-│   ├── lectures/
-│   ├── labs/
-│   └── slides/
-│
-├── examples/
-│   ├── basic/
-│   ├── motion_detection/
-│   ├── tracking/
-│   └── gesture/
-│
-├── datasets/
-│
-├── projects/
-│
-├── assignments/
-│
-├── resources/
-│
-└── README.md
-</code></pre></div></div>
-
-<h2 id="labs">Labs</h2>
-
-<p>Each lab includes</p>
-
-<ul>
-  <li>Objectives</li>
-  <li>Background</li>
-  <li>Step-by-step instructions</li>
-  <li>Sample code</li>
-  <li>Exercises</li>
-  <li>Challenge tasks</li>
-</ul>
 
 <h2 id="final-project">Final Project</h2>
 
 <p>Students will design and implement an event-camera application.</p>
 
-<p>Possible topics include</p>
+<p>Possible topics include:</p>
 
 <ul>
   <li>Motion detection</li>
@@ -280,12 +196,8 @@
   </thead>
   <tbody>
     <tr>
-      <td>Weekly Labs</td>
-      <td style="text-align: right">30%</td>
-    </tr>
-    <tr>
       <td>Participation</td>
-      <td style="text-align: right">10%</td>
+      <td style="text-align: right">40%</td>
     </tr>
     <tr>
       <td>Project Proposal</td>
@@ -301,20 +213,6 @@
     </tr>
   </tbody>
 </table>
-
-<h2 id="resources">Resources</h2>
-
-<p>Useful references will be provided throughout the course.</p>
-
-<p>Recommended topics include</p>
-
-<ul>
-  <li>Event-based Vision</li>
-  <li>Neuromorphic Computing</li>
-  <li>Event Cameras</li>
-  <li>OpenMV Documentation</li>
-  <li>Python Programming</li>
-</ul>
 
 <h2 id="github-workflow">GitHub Workflow</h2>
 

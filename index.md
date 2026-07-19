@@ -4,60 +4,47 @@ title: Event Sensor Course
 ---
 <div class="headline">
   <a href="{{ site.baseurl | prepend: site.url }}/" class="no-underline headline-left">
-    <img src="{{ '/assets/favicon.svg' | relative_url }}"
-         alt="Logo"
-         class="headline-logo">
     Event Sensor Course
   </a>
 
+  <span  style="display:inline; " class= "headline-right">
+  <a href="index_ja.html">🇯🇵</a>  
+  </span>
 
 </div>
+
 
 <div style="text-align: center;">
 <img src="https://www.e3computing.org/assets/images/2026_first-dvs.gif" width="50%" alt="image">
 </div>
 
-## About
-This is a hands-on course introducing event-based vision through practical experiments and projects using  event sensor.
+## Overview
 
-Unlike conventional cameras that capture complete image frames, **event cameras** record only changes in brightness, enabling extremely low latency, high dynamic range, and efficient sensing.
+This course introduces event-based vision using the OpenMV X320 event camera platform. Students will learn how event cameras differ from conventional frame-based cameras and develop real-time vision applications using MicroPython. Through a sequence of laboratory exercises, students will acquire skills in event stream acquisition, visualization, motion detection, object tracking, and embedded AI deployment.
 
-This course introduces the fundamentals of event-based vision through practical exercises and project-based learning. Students will learn how event cameras work, collect event streams, process event data, and develop their own event-driven applications.
-
-No prior knowledge of event cameras is required.
+The course emphasizes practical implementation, rapid prototyping, and project-based learning.
 
 ## Important Links
 
 - Github: [https://github.com/orgs/EventSensorCourse/](https://github.com/orgs/EventSensorCourse/)
 - UoA Course Catalog: [https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/](https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/)
 
-## Course Information
-
-| Item | Details |
-|------|---------|
-| Course | Event Camera Exploration |
-| Credits | 1 |
-| Format | Laboratory / Hands-on |
-| Language | English |
-| Duration | 15 Weeks |
-| Hardware | OpenMV X320 Event Camera |
-| Programming | Python |
-| Prerequisites | Basic programming knowledge |
-
-
-
 
 ## Learning Outcomes
 
-After completing this course, students will be able to
+By the end of the course, students will be able to:
 
-- Understand the principles of event-based vision
-- Operate an OpenMV X320 event camera
-- Capture and visualize event streams
-- Process event data using Python
-- Implement simple event-based vision algorithms
-- Develop a complete event-camera application
-- Present and demonstrate a working project
+1. Operate an OpenMV X320 event camera system.
+2. Program event-based vision applications using MicroPython.
+3. Process and visualize event streams.
+4. Implement motion and gesture recognition systems.
+5. Integrate event camera data with embedded AI algorithms.
+6. Develop a complete event-driven vision prototype.
+
+## Prerequisites
+1. Basic Python programming (desired, will be covered)
+2. Basic electronics knowledge (desired, will be covered)
+3. No prior knowledge of computer vision is required
 
 
 ## Software
@@ -65,15 +52,14 @@ After completing this course, students will be able to
 Students will use
 
 - Python
-- OpenMV IDE
-- Git
-- GitHub
-- Visual Studio Code (recommended)
+- OpenMV IDE: [https://openmv.io/pages/download](https://openmv.io/pages/download). For Windows user, portable ZIP file is also available.
+- Git & GitHub: Please create an acount at [https://github.com/](https://github.com/) using your university email. We will add you into the Github repository/organization.
 
 
 ## Hardware
 
 - OpenMV X320 Event Camera
+- H7 Plus Development Board
 - USB Cable
 - PC (Windows, Linux, or macOS)
 
@@ -82,8 +68,8 @@ Students will use
 
 | Week | Topic | Laboratory |
 |------|-------|------------|
-| 1 | Introduction to Event Cameras | Camera demonstration |
-| 2 | Hardware Setup | Install software and connect the camera |
+| 1 | Week 0:  Foundations - Python and Basic Electronics (Preparatory Module) | - |
+| 2 | Week 1: Introduction and Setup | Install software and connect the camera |
 | 3 | Event Streams | Capture and visualize events |
 | 4 | Motion Sensing | Observe motion-generated events |
 | 5 | Lighting & Dynamic Range | Indoor and outdoor experiments |
@@ -96,52 +82,13 @@ Students will use
 | 12 | Project Development | Implementation |
 | 13 | Project Development | Testing and refinement |
 | 14 | Project Development | Final integration |
-| 15 | Project Demonstration | Presentation and demo |
-
-
-## Repository Structure
-
-```
-.
-├── docs/
-│   ├── lectures/
-│   ├── labs/
-│   └── slides/
-│
-├── examples/
-│   ├── basic/
-│   ├── motion_detection/
-│   ├── tracking/
-│   └── gesture/
-│
-├── datasets/
-│
-├── projects/
-│
-├── assignments/
-│
-├── resources/
-│
-└── README.md
-```
-
-## Labs
-
-Each lab includes
-
-- Objectives
-- Background
-- Step-by-step instructions
-- Sample code
-- Exercises
-- Challenge tasks
 
 
 ## Final Project
 
 Students will design and implement an event-camera application.
 
-Possible topics include
+Possible topics include:
 
 - Motion detection
 - Object tracking
@@ -157,24 +104,12 @@ Possible topics include
 
 | Component | Weight |
 |-----------|-------:|
-| Weekly Labs | 30% |
-| Participation | 10% |
+| Participation | 40% |
 | Project Proposal | 10% |
 | Final Project | 35% |
 | Final Presentation | 15% |
 
 
-## Resources
-
-Useful references will be provided throughout the course.
-
-Recommended topics include
-
-- Event-based Vision
-- Neuromorphic Computing
-- Event Cameras
-- OpenMV Documentation
-- Python Programming
 
 
 ## GitHub Workflow

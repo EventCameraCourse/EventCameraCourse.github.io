@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<link rel="shortcut icon" type="image/png" href="/assets/favicon.svg" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="/assets/main.css ">
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+        <title> Event Sensor Course </title>
+
+    </head>
+    <body>
+        <div class="content-section">
+            <div class="content">
+                <div class="headline">
+  <a href="http://localhost:4000/" class="no-underline headline-left">
+    イベントセンサコース
+  </a>
+
+  <span style="display:inline;" class="headline-right">
+    <a href="index.html">🇬🇧</a>
+  </span>
+</div>
+
+<div style="text-align: center;">
+<img src="https://www.e3computing.org/assets/images/2026_first-dvs.gif" width="50%" alt="image" />
+</div>
+
+<h2 id="コース概要">コース概要</h2>
+
+<p>本コースでは、OpenMV X320イベントカメラを用いてイベントベースビジョン（Event-Based Vision）の基礎を学びます。従来のフレームベースカメラとイベントカメラの違いを理解し、MicroPythonを用いてリアルタイムビジョンアプリケーションを開発します。</p>
+
+<p>一連の実験を通して、イベントストリームの取得・可視化、動作検出、物体追跡、組込みAIへの応用などの技術を習得します。</p>
+
+<p>本コースでは、実践的な実装、迅速なプロトタイピング、およびプロジェクトベース学習を重視します。</p>
+
+<hr />
+
+<h2 id="重要なリンク">重要なリンク</h2>
+
+<ul>
+  <li>GitHub: https://github.com/orgs/EventSensorCourse/</li>
+  <li>会津大学シラバス: https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/</li>
+</ul>
+
+<hr />
+
+<h2 id="到達目標">到達目標</h2>
+
+<p>本コースを修了すると、学生は以下のことができるようになります。</p>
+
+<ol>
+  <li>OpenMV X320イベントカメラを操作できる。</li>
+  <li>MicroPythonを用いてイベントベースビジョンアプリケーションを開発できる。</li>
+  <li>イベントストリームを取得・処理・可視化できる。</li>
+  <li>動作認識およびジェスチャ認識システムを実装できる。</li>
+  <li>イベントカメラと組込みAIアルゴリズムを統合できる。</li>
+  <li>イベント駆動型ビジョンシステムを設計・実装できる。</li>
+</ol>
+
+<hr />
+
+<h2 id="履修条件">履修条件</h2>
+
+<ol>
+  <li>Pythonの基礎知識（推奨・授業内で説明）</li>
+  <li>電子回路の基礎知識（推奨・授業内で説明）</li>
+  <li>コンピュータビジョンの事前知識は不要</li>
+</ol>
+
+<hr />
+
+<h2 id="使用ソフトウェア">使用ソフトウェア</h2>
+
+<p>学生は以下のソフトウェアを使用します。</p>
+
+<ul>
+  <li>Python</li>
+  <li>OpenMV IDE: https://openmv.io/pages/download
+    <ul>
+      <li>Windows利用者向けにはポータブル版ZIPファイルも利用可能です。</li>
+    </ul>
+  </li>
+  <li>Git &amp; GitHub
+    <ul>
+      <li>大学のメールアドレスを使用して https://github.com/ のアカウントを作成してください。</li>
+      <li>作成後、GitHub Organizationへ招待します。</li>
+    </ul>
+  </li>
+</ul>
+
+<hr />
+
+<h2 id="使用機材">使用機材</h2>
+
+<ul>
+  <li>OpenMV X320 イベントカメラ</li>
+  <li>H7 Plus 開発ボード</li>
+  <li>USBケーブル</li>
+  <li>PC（Windows、Linux、macOS）</li>
+</ul>
+
+<hr />
+
+<h2 id="授業スケジュール">授業スケジュール</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>回</th>
+      <th>内容</th>
+      <th>実験</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>Week 0：Pythonと電子回路の基礎（準備モジュール）</td>
+      <td>-</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Week 1：イントロダクションと環境構築</td>
+      <td>ソフトウェアのインストールとカメラ接続</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>イベントストリーム</td>
+      <td>イベントの取得と可視化</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>動作検出</td>
+      <td>動きによるイベントの観察</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>照明条件とダイナミックレンジ</td>
+      <td>屋内・屋外での実験</td>
+    </tr>
+    <tr>
+      <td>6</td>
+      <td>イベントデータ処理</td>
+      <td>ノイズ除去とイベント蓄積</td>
+    </tr>
+    <tr>
+      <td>7</td>
+      <td>動作検出アルゴリズム</td>
+      <td>動作検出の実装</td>
+    </tr>
+    <tr>
+      <td>8</td>
+      <td>物体追跡</td>
+      <td>移動物体の追跡</td>
+    </tr>
+    <tr>
+      <td>9</td>
+      <td>ジェスチャ認識</td>
+      <td>簡単なジェスチャ認識</td>
+    </tr>
+    <tr>
+      <td>10</td>
+      <td>イベントカメラの応用</td>
+      <td>実社会での応用例</td>
+    </tr>
+    <tr>
+      <td>11</td>
+      <td>プロジェクト提案</td>
+      <td>プロジェクト設計</td>
+    </tr>
+    <tr>
+      <td>12</td>
+      <td>プロジェクト開発</td>
+      <td>実装</td>
+    </tr>
+    <tr>
+      <td>13</td>
+      <td>プロジェクト開発</td>
+      <td>テストと改良</td>
+    </tr>
+    <tr>
+      <td>14</td>
+      <td>プロジェクト開発</td>
+      <td>最終統合</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="最終プロジェクト">最終プロジェクト</h2>
+
+<p>学生はイベントカメラを用いたアプリケーションを企画・設計・実装します。</p>
+
+<p>テーマ例</p>
+
+<ul>
+  <li>動作検出</li>
+  <li>物体追跡</li>
+  <li>ジェスチャ認識</li>
+  <li>イベントデータ可視化</li>
+  <li>高速センシング</li>
+  <li>ヒューマンコンピュータインタラクション</li>
+  <li>ロボティクス</li>
+  <li>独自アプリケーション</li>
+</ul>
+
+<hr />
+
+<h2 id="成績評価">成績評価</h2>
+
+<table>
+  <thead>
+    <tr>
+      <th>項目</th>
+      <th style="text-align: right">割合</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>授業参加</td>
+      <td style="text-align: right">40%</td>
+    </tr>
+    <tr>
+      <td>プロジェクト提案</td>
+      <td style="text-align: right">10%</td>
+    </tr>
+    <tr>
+      <td>最終プロジェクト</td>
+      <td style="text-align: right">35%</td>
+    </tr>
+    <tr>
+      <td>最終発表</td>
+      <td style="text-align: right">15%</td>
+    </tr>
+  </tbody>
+</table>
+
+<hr />
+
+<h2 id="githubの利用方法">GitHubの利用方法</h2>
+
+<p>学期を通して、学生は以下を行います。</p>
+
+<ol>
+  <li>コースリポジトリをクローンする。</li>
+  <li>毎週の実験課題を実施する。</li>
+  <li>定期的にコミットする。</li>
+  <li>GitHubへプッシュする。</li>
+  <li>GitHubを通じて課題を提出する。</li>
+  <li>バージョン管理を利用して最終プロジェクトを開発する。</li>
+</ol>
+
+<hr />
+
+<h2 id="ライセンス">ライセンス</h2>
+
+<p>特に明記がない限り、本コースの教材は教育目的で自由に利用できます。</p>
+
+<hr />
+
+<h2 id="管理者">管理者</h2>
+
+<ul>
+  <li>Khanh N. Dang（連絡先は https://u-aizu.ac.jp/~khanh/ を参照）</li>
+  <li>2026年度: Rui Shiota（m5291066@u-aizu.ac.jp）</li>
+</ul>
+
+            </div>
+        </div>
+    </body>
+</html>
