@@ -13,8 +13,23 @@ title: Event Sensor Course
 
 </div>
 
+<div style="text-align: center;">
+<img src="https://www.e3computing.org/assets/images/2026_first-dvs.gif" width="50%" alt="image">
+</div>
 
+## About
 This is a hands-on course introducing event-based vision through practical experiments and projects using  event sensor.
+
+Unlike conventional cameras that capture complete image frames, **event cameras** record only changes in brightness, enabling extremely low latency, high dynamic range, and efficient sensing.
+
+This course introduces the fundamentals of event-based vision through practical exercises and project-based learning. Students will learn how event cameras work, collect event streams, process event data, and develop their own event-driven applications.
+
+No prior knowledge of event cameras is required.
+
+## Important Links
+
+- Github: [https://github.com/orgs/EventSensorCourse/](https://github.com/orgs/EventSensorCourse/)
+- UoA Course Catalog: [https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/](https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/)
 
 ## Course Information
 
@@ -29,17 +44,8 @@ This is a hands-on course introducing event-based vision through practical exper
 | Programming | Python |
 | Prerequisites | Basic programming knowledge |
 
----
 
-## Course Description
 
-Unlike conventional cameras that capture complete image frames, **event cameras** record only changes in brightness, enabling extremely low latency, high dynamic range, and efficient sensing.
-
-This course introduces the fundamentals of event-based vision through practical exercises and project-based learning. Students will learn how event cameras work, collect event streams, process event data, and develop their own event-driven applications.
-
-No prior knowledge of event cameras is required.
-
----
 
 ## Learning Outcomes
 
@@ -53,7 +59,6 @@ After completing this course, students will be able to
 - Develop a complete event-camera application
 - Present and demonstrate a working project
 
----
 
 ## Software
 
@@ -65,7 +70,6 @@ Students will use
 - GitHub
 - Visual Studio Code (recommended)
 
----
 
 ## Hardware
 
@@ -73,7 +77,6 @@ Students will use
 - USB Cable
 - PC (Windows, Linux, or macOS)
 
----
 
 ## Weekly Schedule
 
@@ -95,7 +98,6 @@ Students will use
 | 14 | Project Development | Final integration |
 | 15 | Project Demonstration | Presentation and demo |
 
----
 
 ## Repository Structure
 
@@ -123,8 +125,6 @@ Students will use
 └── README.md
 ```
 
----
-
 ## Labs
 
 Each lab includes
@@ -136,7 +136,6 @@ Each lab includes
 - Exercises
 - Challenge tasks
 
----
 
 ## Final Project
 
@@ -153,7 +152,6 @@ Possible topics include
 - Robotics
 - Custom applications
 
----
 
 ## Assessment
 
@@ -165,7 +163,6 @@ Possible topics include
 | Final Project | 35% |
 | Final Presentation | 15% |
 
----
 
 ## Resources
 
@@ -179,22 +176,6 @@ Recommended topics include
 - OpenMV Documentation
 - Python Programming
 
----
-
-## Course Philosophy
-
-This course emphasizes
-
-- Learning by doing
-- Exploration over memorization
-- Experimentation
-- Creativity
-- Open-source development
-- Team collaboration
-
-Students are encouraged to modify examples, perform their own experiments, and share interesting discoveries with the class.
-
----
 
 ## GitHub Workflow
 
@@ -207,13 +188,11 @@ Throughout the semester, students will
 5. Submit assignments through GitHub.
 6. Develop their final project using version control.
 
----
 
 ## License
 
 Unless otherwise specified, all course materials are released for educational use.
 
----
 
 ## Maintainers
 
