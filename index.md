@@ -10,9 +10,7 @@ title: Event Sensor Course
     Event Sensor Course
   </a>
 
-  <span class="headline-right">
-    <a href="https://u-aizu.ac.jp/">会津大学</a>
-  </span>
+
 </div>
 
 

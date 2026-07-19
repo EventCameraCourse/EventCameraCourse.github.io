@@ -1,14 +1,15 @@
 .headline {
   display: flex;
   justify-content: space-between;
-  font-size: 1.9em;
+  font-size: 1.5em;
   font-weight: bold;
   color: #ff7f2a;
+  padding: 16px  0px 30px 0px ;
+
 }
 
 .headline a {
   display: inline-block;  
-  padding: 16px  0px 30px 0px ;
   color: #ff7f2a;
 
 }
@@ -17,20 +18,14 @@
     display: flex;
     align-items: center;
     gap: 10px;
-  color: #ff7f2a;
+    color: #ff7f2a;
 
 }
 
 .headline-logo {
-    width: 32px;
-    height: 32px;
+    width: 20px;
+    height: 20px;
 }
-
-.headline-right {
-  font-size: 0.8em;
-  font-weight: 300;
-}
-
 
 
 body {
