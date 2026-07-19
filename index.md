@@ -20,28 +20,42 @@ title: Event Sensor Course
 
 ## Overview
 
-This course introduces event-based vision using the OpenMV X320 event camera platform. Students will learn how event cameras differ from conventional frame-based cameras and develop real-time vision applications using MicroPython. Through a sequence of laboratory exercises, students will acquire skills in event stream acquisition, visualization, motion detection, object tracking, and embedded AI deployment.
+This course introduces the fundamentals of event cameras through hands-on experiments and
+self-directed projects. Students will learn how event cameras differ from conventional frame-
+based cameras and explore their unique capabilities in high-speed and low-latency vision
+applications. The course emphasizes experimentation and creative problem-solving rather than
+lectures.
 
-The course emphasizes practical implementation, rapid prototyping, and project-based learning.
+
 
 ## Important Links
 
 - Github: [https://github.com/orgs/EventSensorCourse/](https://github.com/orgs/EventSensorCourse/)
 - UoA Course Catalog: [https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/](https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/)
 
+## Target Audience
+
+Undergraduate students with basic programming knowledge
+
+## Learning Style
+
+Project-based, exploration-oriented
+
 
 ## Learning Outcomes
 
 By the end of the course, students will be able to:
 
-1. Operate an OpenMV X320 event camera system.
-2. Program event-based vision applications using MicroPython.
-3. Process and visualize event streams.
-4. Implement motion and gesture recognition systems.
-5. Integrate event camera data with embedded AI algorithms.
-6. Develop a complete event-driven vision prototype.
+By the end of the course, students will be able to:
+1. Explain the basic principles of event-based vision.
+2. Operate the OpenMV X320 event camera.
+3. Acquire and visualize event streams.
+4. Design simple event-driven vision algorithms.
+5. Develop a small project using event camera data.
+6. Present and demonstrate their solutions.
 
 ## Prerequisites
+
 1. Basic Python programming (desired, will be covered)
 2. Basic electronics knowledge (desired, will be covered)
 3. No prior knowledge of computer vision is required
