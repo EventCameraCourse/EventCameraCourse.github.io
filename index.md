@@ -80,22 +80,24 @@ Students will use
 
 ## Weekly Schedule
 
-| Week | Topic | Laboratory |
-|------|-------|------------|
-| 1 | Week 0:  Foundations - Python and Basic Electronics (Preparatory Module) | - |
-| 2 | Week 1: Introduction and Setup | Install software and connect the camera |
-| 3 | Event Streams | Capture and visualize events |
-| 4 | Motion Sensing | Observe motion-generated events |
-| 5 | Lighting & Dynamic Range | Indoor and outdoor experiments |
-| 6 | Event Processing | Filtering and event accumulation |
-| 7 | Motion Detection | Implement motion detection |
-| 8 | Object Tracking | Track moving objects |
-| 9 | Gesture Recognition | Detect simple gestures |
-| 10 | Event Camera Applications | Explore real-world examples |
-| 11 | Project Proposal | Design your own project |
-| 12 | Project Development | Implementation |
-| 13 | Project Development | Testing and refinement |
-| 14 | Project Development | Final integration |
+# Event Sensor Course — 14 Sessions
+
+| Session | Topic | Contents |
+|---------|-------|----------|
+| 1 | Introduction to Event Cameras | Course orientation, biological inspiration, applications, event cameras vs. conventional cameras |
+| 2 | Event Camera Principles | DVS pixel operation, polarity, asynchronous sensing, event generation mechanism |
+| 3 | Event Data Representation | AER format, event stream structure, visualization methods |
+| 4 | Hands-on: Event Data Acquisition | Setup OpenMV X320, capture event streams, basic visualization |
+| 5 | Event Stream Processing Basics | Event accumulation, frame reconstruction, temporal representation |
+| 6 | Event Data Filtering | Noise removal, filtering techniques, improving event quality |
+| 7 | Time and Spatial Representations | Time surfaces, spatio-temporal event representations |
+| 8 | Event-based Feature Extraction | Edge detection, motion patterns, simple event features |
+| 9 | Event-based Vision Applications | Comparison with frame-based processing, case studies, real-world applications |
+| 10 | Building an Event Processing Pipeline | Implement event acquisition, processing, and visualization pipeline |
+| 11 | Event-based Algorithms and Prototyping | Motion detection, tracking, gesture recognition, embedded implementation |
+| 12 | Project Development | Project proposal, algorithm design, implementation planning |
+| 13 | Project Development and Testing | Prototype implementation, experiments, evaluation, refinement |
+| 14 | Final Presentation | Project demonstration, presentation, course summary |
 
 
 ## Final Project
