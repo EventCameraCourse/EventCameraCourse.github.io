@@ -80,26 +80,24 @@ Students will use
 
 ## Weekly Schedule
 
-# Event Sensor Course — 14 Sessions
-# Event Sensor Course — 14 Sessions
+## Event Sensor Course — 14 Sessions
 
 | Session | Topic | Activities |
 |---------|-------|------------|
-| 1 | Introduction to Event Cameras | Course overview, event camera demonstrations, applications, setup environment |
-| 2 | Event Camera Basics | Understand event generation, polarity, asynchronous sensing, capture first event streams |
-| 3 | Event Data Exploration | Visualize event streams, analyze motion, lighting effects, and event characteristics |
-| 4 | Data Acquisition Practice | Collect event datasets using OpenMV X320 under different conditions |
-| 5 | Event Data Processing Basics | Event accumulation, visualization, simple filtering, frame reconstruction |
-| 6 | Exploration Assignment | Students design experiments and collect their own event-camera data |
-| 7 | Event-Based Applications | Explore motion detection, tracking, gesture recognition, and other applications |
-| 8 | Project Planning | Brainstorm project ideas, define objectives, prepare development plan |
-| 9 | Project Development (1) | Implement data processing pipeline and test with collected data |
-| 10 | Project Development (2) | Develop algorithms, improve performance, analyze results |
-| 11 | Project Development (3) | Integration, optimization, and preparation of demonstration |
-| 12 | Project Development (4) | Final testing, debugging, and documentation |
-| 13 | Project Presentation Preparation | Prepare slides, demo system, and project report |
-| 14 | Final Presentation | Project demonstration, discussion, and course summary |
-
+| 1 | Introduction to Event Cameras | Course overview, event camera demonstrations, applications, hardware/software setup |
+| 2 | Getting Started with Event Cameras | Basic event generation, camera operation, first event-stream acquisition, Python/electronics preparation |
+| 3 | Event Data Exploration | Visualize event streams, explore motion, lighting conditions, noise, and event characteristics |
+| 4 | Event Data Acquisition | Collect event datasets using OpenMV X320; perform experiments with different objects and environments |
+| 5 | Basic Event Processing | Event visualization, accumulation, filtering, and simple processing pipeline implementation |
+| 6 | Project Proposal | Brainstorm project ideas, define objectives, select datasets, and prepare development plans |
+| 7 | Project Development (1) | Implement data acquisition pipeline and collect required data |
+| 8 | Project Development (2) | Develop initial algorithm and prototype system |
+| 9 | Progress Report  | Present project progress, preliminary results, challenges, and future plans |
+| 10 | Project Development (3) | Test prototype, analyze results, and improve implementation |
+| 11 | Project Development (4) | Continue implementation, optimize algorithms, and expand functionality |
+| 12 | Project Development (5) | Refine system, conduct experiments, and evaluate performance |
+| 13 | Final Integration and Presentation Preparation | Complete final system, prepare demonstrations, slides, and documentation |
+| 14 | Final Presentation | Project demonstration, presentations, discussion, and course reflection |
 ## Final Project
 
 Students will design and implement an event-camera application.
