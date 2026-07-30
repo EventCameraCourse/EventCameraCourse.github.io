@@ -92,8 +92,8 @@ Students will use
 | 6 | Project Proposal | Brainstorm project ideas, define objectives, select datasets, and prepare development plans | \[[Proposal](https://github.com/EventSensorCourse/Projects/tree/main/1_proposal)\] |
 | 7 | Project Development (1) | Implement data acquisition pipeline and collect required data | - |
 | 8 | Project Development (2) | Develop initial algorithm and prototype system | - |
-| 9 | Progress Report  | Present project progress, preliminary results, challenges, and future plans | \[[Progress](https://github.com/EventSensorCourse/Projects/tree/main/2_progress)\]  |
-| 10 | Project Development (3) | Test prototype, analyze results, and improve implementation | - |
+| 9 | Project Development (3) | Test prototype, analyze results, and improve implementation | - |
+| 10 | Progress Report  | Present project progress, preliminary results, challenges, and future plans | \[[Progress](https://github.com/EventSensorCourse/Projects/tree/main/2_progress)\]  |
 | 11 | Project Development (4) | Continue implementation, optimize algorithms, and expand functionality | - |
 | 12 | Project Development (5) | Refine system, conduct experiments, and evaluate performance | - |
 | 13 | Final Integration and Presentation Preparation | Complete final system, prepare demonstrations, slides, and documentation | - |
