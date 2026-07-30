@@ -17,108 +17,114 @@ title: イベントセンサコース
 <img src="https://www.e3computing.org/assets/images/2026_first-dvs.gif" width="50%" alt="image">
 </div>
 
-## コース概要
+## 概要
 
-本コースでは、OpenMV X320イベントカメラを用いてイベントベースビジョン（Event-Based Vision）の基礎を学びます。従来のフレームベースカメラとイベントカメラの違いを理解し、MicroPythonを用いてリアルタイムビジョンアプリケーションを開発します。
+本コースでは、実践的な実験と自主的なプロジェクトを通して、イベントカメラの基礎を学びます。
 
-一連の実験を通して、イベントストリームの取得・可視化、動作検出、物体追跡、組込みAIへの応用などの技術を習得します。
+学生は、イベントカメラが従来のフレームベースカメラとどのように異なるかを理解し、高速・低遅延ビジョンアプリケーションにおけるイベントカメラの特徴や可能性を探究します。
 
-本コースでは、実践的な実装、迅速なプロトタイピング、およびプロジェクトベース学習を重視します。
+本コースでは、講義中心ではなく、実験・試作・創造的な問題解決を重視します。
 
 ---
 
 ## 重要なリンク
 
-- GitHub: https://github.com/orgs/EventSensorCourse/
-- 会津大学シラバス: https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/
+- GitHub: [https://github.com/orgs/EventSensorCourse/](https://github.com/orgs/EventSensorCourse/)
+- 会津大学 シラバス: [https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/](https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/)
+
+## 対象学生
+
+基本的なプログラミング知識を持つ学部学生
+
+## 学習スタイル
+
+プロジェクトベース・探索型学習
 
 ---
 
-## 到達目標
+## 学習到達目標
 
-本コースを修了すると、学生は以下のことができるようになります。
+コース終了時に、学生は以下の能力を身につけます。
 
-1. OpenMV X320イベントカメラを操作できる。
-2. MicroPythonを用いてイベントベースビジョンアプリケーションを開発できる。
-3. イベントストリームを取得・処理・可視化できる。
-4. 動作認識およびジェスチャ認識システムを実装できる。
-5. イベントカメラと組込みAIアルゴリズムを統合できる。
-6. イベント駆動型ビジョンシステムを設計・実装できる。
-
----
-
-## 履修条件
-
-1. Pythonの基礎知識（推奨・授業内で説明）
-2. 電子回路の基礎知識（推奨・授業内で説明）
-3. コンピュータビジョンの事前知識は不要
+1. イベントベースビジョンの基本原理を説明できる。
+2. OpenMV X320 イベントカメラを操作できる。
+3. イベントストリームを取得・可視化できる。
+4. 簡単なイベント駆動型ビジョンアルゴリズムを設計できる。
+5. イベントカメラデータを用いた小規模なプロジェクトを開発できる。
+6. 開発したシステムの発表およびデモンストレーションを行える。
 
 ---
 
-## 使用ソフトウェア
+## 前提知識
 
-学生は以下のソフトウェアを使用します。
+1. 基本的な Python プログラミング（推奨、コース内でも扱います）
+2. 基本的な電子回路の知識（推奨、コース内でも扱います）
+3. コンピュータビジョンに関する事前知識は必要ありません
+
+---
+
+## ソフトウェア
+
+授業では以下のソフトウェアを使用します。
 
 - Python
-- OpenMV IDE: https://openmv.io/pages/download
-  - Windows利用者向けにはポータブル版ZIPファイルも利用可能です。
-- Git & GitHub
-  - 大学のメールアドレスを使用して https://github.com/ のアカウントを作成してください。
-  - 作成後、GitHub Organizationへ招待します。
+- OpenMV IDE: [https://openmv.io/pages/download](https://openmv.io/pages/download)  
+  ※Windows ユーザー向けには Portable ZIP 版も利用できます。
+- Git & GitHub: 大学メールアドレスを使用して [https://github.com/](https://github.com/) にアカウントを作成してください。作成後、授業用 GitHub リポジトリ／Organization に招待します。
 
 ---
 
-## 使用機材
+## ハードウェア
 
 - OpenMV X320 イベントカメラ
 - H7 Plus 開発ボード
-- USBケーブル
-- PC（Windows、Linux、macOS）
+- USB ケーブル
+- PC（Windows, Linux, または macOS）
 
 ---
 
-## 授業スケジュール
+# イベントセンサコース — 全14回
 
-| 回 | 内容 | 実験 |
-|----|------|------|
-| 1 | Week 0：Pythonと電子回路の基礎（準備モジュール） | - |
-| 2 | Week 1：イントロダクションと環境構築 | ソフトウェアのインストールとカメラ接続 |
-| 3 | イベントストリーム | イベントの取得と可視化 |
-| 4 | 動作検出 | 動きによるイベントの観察 |
-| 5 | 照明条件とダイナミックレンジ | 屋内・屋外での実験 |
-| 6 | イベントデータ処理 | ノイズ除去とイベント蓄積 |
-| 7 | 動作検出アルゴリズム | 動作検出の実装 |
-| 8 | 物体追跡 | 移動物体の追跡 |
-| 9 | ジェスチャ認識 | 簡単なジェスチャ認識 |
-| 10 | イベントカメラの応用 | 実社会での応用例 |
-| 11 | プロジェクト提案 | プロジェクト設計 |
-| 12 | プロジェクト開発 | 実装 |
-| 13 | プロジェクト開発 | テストと改良 |
-| 14 | プロジェクト開発 | 最終統合 |
+| 回 | 内容 | 活動内容 | 教材 |
+|---------|-------|------------|-----------|
+| 1 | イベントカメラ入門 | コース概要、イベントカメラのデモ、応用例、ハードウェア・ソフトウェア環境設定 | \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-01)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-01)\] |
+| 2 | イベントカメラの利用開始 | イベント生成の基礎、カメラ操作、初めてのイベントストリーム取得、Python・電子回路準備 | \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-02)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-02)\] |
+| 3 | イベントデータ探索 | イベントストリームの可視化、動き・照明条件・ノイズ・イベント特性の調査 | \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-03)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-03)\] |
+| 4 | イベントデータ取得 | OpenMV X320 を用いたイベントデータ収集、異なる物体・環境での実験 | \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-04)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-04)\] |
+| 5 | 基本的なイベント処理 | イベント可視化、イベント蓄積、フィルタリング、基本的な処理パイプラインの実装 | \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-05)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-05)\] |
+| 6 | プロジェクト提案 | アイデア検討、目的設定、データ選択、開発計画の作成 | \[[Proposal](https://github.com/EventSensorCourse/Projects/tree/main/1_proposal)\] |
+| 7 | プロジェクト開発 (1) | データ取得パイプラインの実装、必要なデータ収集 | - |
+| 8 | プロジェクト開発 (2) | 初期アルゴリズム開発、プロトタイプシステム構築 | - |
+| 9 | プロジェクト開発 (3) | プロトタイプ評価、結果分析、実装改善 | - |
+| 10 | 進捗報告 | 開発状況、予備結果、課題、今後の計画を発表 | \[[Progress](https://github.com/EventSensorCourse/Projects/tree/main/2_progress)\] |
+| 11 | プロジェクト開発 (4) | 実装継続、アルゴリズム最適化、機能拡張 | - |
+| 12 | プロジェクト開発 (5) | システム改善、実験実施、性能評価 | - |
+| 13 | 最終統合・発表準備 | 最終システム完成、デモ準備、スライド・ドキュメント作成 | - |
+| 14 | 最終発表 | プロジェクトデモ、発表、ディスカッション、コース振り返り | \[[Final](https://github.com/EventSensorCourse/Projects/tree/main/3_final)\] |
 
 ---
 
 ## 最終プロジェクト
 
-学生はイベントカメラを用いたアプリケーションを企画・設計・実装します。
+学生はイベントカメラを利用したアプリケーションを設計・開発します。
 
-テーマ例
+テーマ例:
 
-- 動作検出
+- 動き検出
 - 物体追跡
 - ジェスチャ認識
-- イベントデータ可視化
+- イベント可視化
 - 高速センシング
 - ヒューマンコンピュータインタラクション
 - ロボティクス
-- 独自アプリケーション
+- その他の独自アプリケーション
 
 ---
 
 ## 成績評価
 
 | 項目 | 割合 |
-|------|-----:|
+|-----------|-------:|
 | 授業参加 | 40% |
 | プロジェクト提案 | 10% |
 | 最終プロジェクト | 35% |
@@ -126,26 +132,26 @@ title: イベントセンサコース
 
 ---
 
-## GitHubの利用方法
+## GitHub ワークフロー
 
 学期を通して、学生は以下を行います。
 
-1. コースリポジトリをクローンする。
+1. 授業リポジトリを Clone する。
 2. 毎週の実験課題を実施する。
-3. 定期的にコミットする。
-4. GitHubへプッシュする。
-5. GitHubを通じて課題を提出する。
+3. 定期的に変更を Commit する。
+4. GitHub へ Push する。
+5. GitHub を通して課題を提出する。
 6. バージョン管理を利用して最終プロジェクトを開発する。
 
 ---
 
 ## ライセンス
 
-特に明記がない限り、本コースの教材は教育目的で自由に利用できます。
+特別な指定がない限り、すべての授業資料は教育目的で利用可能です。
 
 ---
 
-## 管理者
+## 担当者
 
-- Khanh N. Dang（連絡先は https://u-aizu.ac.jp/~khanh/ を参照）
-- 2026年度: Rui Shiota（m5291066@u-aizu.ac.jp）
+- ダン　ナム　カイン（連絡先は[こちら](https://u-aizu.ac.jp/~khanh/)を参照）
+- AY2026: 塩田　瑠惟 (m5291066@u-aizu.ac.jp)
