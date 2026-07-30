@@ -89,10 +89,10 @@ Students will use
 | 3 | Event Data Exploration | Visualize event streams, explore motion, lighting conditions, noise, and event characteristics |  \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-03)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-03)\] |
 | 4 | Event Data Acquisition | Collect event datasets using OpenMV X320; perform experiments with different objects and environments | \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-04)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-04)\] |
 | 5 | Basic Event Processing | Event visualization, accumulation, filtering, and simple processing pipeline implementation | \[[Slide](https://github.com/EventSensorCourse/Slides/tree/main/session-05)\], \[[Lab](https://github.com/EventSensorCourse/Labs/tree/main/session-05)\] |
-| 6 | Project Proposal | Brainstorm project ideas, define objectives, select datasets, and prepare development plans | \[[Proposals](https://github.com/EventSensorCourse/Projects/tree/main/proposal)\] |
+| 6 | Project Proposal | Brainstorm project ideas, define objectives, select datasets, and prepare development plans | \[[Proposal](https://github.com/EventSensorCourse/Projects/tree/main/proposal)\] |
 | 7 | Project Development (1) | Implement data acquisition pipeline and collect required data | - |
 | 8 | Project Development (2) | Develop initial algorithm and prototype system | - |
-| 9 | Progress Report  | Present project progress, preliminary results, challenges, and future plans | \[[Reports](https://github.com/EventSensorCourse/Projects/tree/main/progress)\]  |
+| 9 | Progress Report  | Present project progress, preliminary results, challenges, and future plans | \[[Progress](https://github.com/EventSensorCourse/Projects/tree/main/progress)\]  |
 | 10 | Project Development (3) | Test prototype, analyze results, and improve implementation | - |
 | 11 | Project Development (4) | Continue implementation, optimize algorithms, and expand functionality | - |
 | 12 | Project Development (5) | Refine system, conduct experiments, and evaluate performance | - |
