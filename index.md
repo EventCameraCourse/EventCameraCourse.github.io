@@ -98,6 +98,7 @@ Students will use
 | 12 | Project Development (5) | Refine system, conduct experiments, and evaluate performance |
 | 13 | Final Integration and Presentation Preparation | Complete final system, prepare demonstrations, slides, and documentation |
 | 14 | Final Presentation | Project demonstration, presentations, discussion, and course reflection |
+
 ## Final Project
 
 Students will design and implement an event-camera application.
