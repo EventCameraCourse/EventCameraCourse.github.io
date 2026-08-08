@@ -7,9 +7,9 @@ title: Event Sensor Course
     Event Sensor Course
   </a>
 
-  <span  style="display:inline; " class= "headline-right">
+  <!-- <span  style="display:inline; " class= "headline-right">
   <a href="index_ja.html">🇯🇵</a>  
-  </span>
+  </span> -->
 
 </div>
 
