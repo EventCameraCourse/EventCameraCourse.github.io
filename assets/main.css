@@ -199,3 +199,24 @@ tr:nth-child(even) {
 tr:hover {
     background-color: #f3f4f6;
 }
+
+
+
+/* For video grid */
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  width: 100%;
+}
+
+.video-item {
+  width: 100%;
+}
+
+.video-item iframe {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  display: block;
+}

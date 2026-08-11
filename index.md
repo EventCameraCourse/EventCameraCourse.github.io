@@ -27,6 +27,54 @@ applications. The course emphasizes experimentation and creative problem-solving
 lectures.
 
 
+## Examples of Event sensor applications
+
+<div class="video-grid">
+
+  <div class="video-item">
+    <iframe
+      src="https://www.youtube.com/embed/vlIl5M0hnFI?si=YH0tL7vFmvHZ38I4"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="video-item">
+    <iframe
+      src="https://www.youtube.com/embed/Zk9bifzXaMI?si=ylKyH5JCjlmpVlFk"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="video-item">
+    <iframe
+      src="https://www.youtube.com/embed/lv-X66_9wF4?si=w7YqI3jHuGfmCZEg"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <div class="video-item">
+    <iframe
+      src="https://www.youtube.com/embed/xB605mAoUpQ?si=xkbMOori9-UvwnHP"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+</div>
+
+- Please check this page ([https://www.prophesee.ai/event-based-sensor-genx320/](https://www.prophesee.ai/event-based-sensor-genx320/)) for some application demos.
+
 
 ## Important Links
 

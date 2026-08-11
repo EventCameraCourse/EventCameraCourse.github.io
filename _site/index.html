@@ -22,9 +22,9 @@
     Event Sensor Course
   </a>
 
-  <span style="display:inline; " class="headline-right">
+  <!-- <span  style="display:inline; " class= "headline-right">
   <a href="index_ja.html">🇯🇵</a>  
-  </span>
+  </span> -->
 
 </div>
 
@@ -34,9 +34,41 @@
 
 <h2 id="overview">Overview</h2>
 
-<p>This course introduces event-based vision using the OpenMV X320 event camera platform. Students will learn how event cameras differ from conventional frame-based cameras and develop real-time vision applications using MicroPython. Through a sequence of laboratory exercises, students will acquire skills in event stream acquisition, visualization, motion detection, object tracking, and embedded AI deployment.</p>
+<p>This course introduces the fundamentals of event cameras through hands-on experiments and
+self-directed projects. Students will learn how event cameras differ from conventional frame-
+based cameras and explore their unique capabilities in high-speed and low-latency vision
+applications. The course emphasizes experimentation and creative problem-solving rather than
+lectures.</p>
 
-<p>The course emphasizes practical implementation, rapid prototyping, and project-based learning.</p>
+<h2 id="examples-of-event-sensor-applications">Examples of Event sensor applications</h2>
+
+<div class="video-grid">
+
+  <div class="video-item">
+    <iframe src="https://www.youtube.com/embed/vlIl5M0hnFI?si=YH0tL7vFmvHZ38I4" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
+    </iframe>
+  </div>
+
+  <div class="video-item">
+    <iframe src="https://www.youtube.com/embed/Zk9bifzXaMI?si=ylKyH5JCjlmpVlFk" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
+    </iframe>
+  </div>
+
+  <div class="video-item">
+    <iframe src="https://www.youtube.com/embed/lv-X66_9wF4?si=w7YqI3jHuGfmCZEg" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
+    </iframe>
+  </div>
+
+  <div class="video-item">
+    <iframe src="https://www.youtube.com/embed/xB605mAoUpQ?si=xkbMOori9-UvwnHP" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="">
+    </iframe>
+  </div>
+
+</div>
+
+<ul>
+  <li>Please check this page (<a href="https://www.prophesee.ai/event-based-sensor-genx320/">https://www.prophesee.ai/event-based-sensor-genx320/</a>) for some application demos.</li>
+</ul>
 
 <h2 id="important-links">Important Links</h2>
 
@@ -45,20 +77,30 @@
   <li>UoA Course Catalog: <a href="https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/">https://u-aizu.ac.jp/en/curriculum/undergraduate/syllabus/</a></li>
 </ul>
 
+<h2 id="target-audience">Target Audience</h2>
+
+<p>Undergraduate students with basic programming knowledge</p>
+
+<h2 id="learning-style">Learning Style</h2>
+
+<p>Project-based, exploration-oriented</p>
+
 <h2 id="learning-outcomes">Learning Outcomes</h2>
 
 <p>By the end of the course, students will be able to:</p>
 
+<p>By the end of the course, students will be able to:</p>
 <ol>
-  <li>Operate an OpenMV X320 event camera system.</li>
-  <li>Program event-based vision applications using MicroPython.</li>
-  <li>Process and visualize event streams.</li>
-  <li>Implement motion and gesture recognition systems.</li>
-  <li>Integrate event camera data with embedded AI algorithms.</li>
-  <li>Develop a complete event-driven vision prototype.</li>
+  <li>Explain the basic principles of event-based vision.</li>
+  <li>Operate the OpenMV X320 event camera.</li>
+  <li>Acquire and visualize event streams.</li>
+  <li>Design simple event-driven vision algorithms.</li>
+  <li>Develop a small project using event camera data.</li>
+  <li>Present and demonstrate their solutions.</li>
 </ol>
 
 <h2 id="prerequisites">Prerequisites</h2>
+
 <ol>
   <li>Basic Python programming (desired, will be covered)</li>
   <li>Basic electronics knowledge (desired, will be covered)</li>
@@ -86,84 +128,101 @@
 
 <h2 id="weekly-schedule">Weekly Schedule</h2>
 
+<h2 id="event-sensor-course--14-sessions">Event Sensor Course — 14 Sessions</h2>
+
 <table>
   <thead>
     <tr>
-      <th>Week</th>
+      <th>Session</th>
       <th>Topic</th>
-      <th>Laboratory</th>
+      <th>Activities</th>
+      <th>Materials</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>1</td>
-      <td>Week 0:  Foundations - Python and Basic Electronics (Preparatory Module)</td>
-      <td>-</td>
+      <td>Introduction to Event Cameras</td>
+      <td>Course overview, event camera demonstrations, applications, hardware/software setup</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Slides/tree/main/session-01">Slide</a>], [<a href="https://github.com/EventSensorCourse/Labs/tree/main/session-01">Lab</a>]</td>
     </tr>
     <tr>
       <td>2</td>
-      <td>Week 1: Introduction and Setup</td>
-      <td>Install software and connect the camera</td>
+      <td>Getting Started with Event Cameras</td>
+      <td>Basic event generation, camera operation, first event-stream acquisition, Python/electronics preparation</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Slides/tree/main/session-02">Slide</a>], [<a href="https://github.com/EventSensorCourse/Labs/tree/main/session-02">Lab</a>]</td>
     </tr>
     <tr>
       <td>3</td>
-      <td>Event Streams</td>
-      <td>Capture and visualize events</td>
+      <td>Event Data Exploration</td>
+      <td>Visualize event streams, explore motion, lighting conditions, noise, and event characteristics</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Slides/tree/main/session-03">Slide</a>], [<a href="https://github.com/EventSensorCourse/Labs/tree/main/session-03">Lab</a>]</td>
     </tr>
     <tr>
       <td>4</td>
-      <td>Motion Sensing</td>
-      <td>Observe motion-generated events</td>
+      <td>Event Data Acquisition</td>
+      <td>Collect event datasets using OpenMV X320; perform experiments with different objects and environments</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Slides/tree/main/session-04">Slide</a>], [<a href="https://github.com/EventSensorCourse/Labs/tree/main/session-04">Lab</a>]</td>
     </tr>
     <tr>
       <td>5</td>
-      <td>Lighting &amp; Dynamic Range</td>
-      <td>Indoor and outdoor experiments</td>
+      <td>Basic Event Processing</td>
+      <td>Event visualization, accumulation, filtering, and simple processing pipeline implementation</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Slides/tree/main/session-05">Slide</a>], [<a href="https://github.com/EventSensorCourse/Labs/tree/main/session-05">Lab</a>]</td>
     </tr>
     <tr>
       <td>6</td>
-      <td>Event Processing</td>
-      <td>Filtering and event accumulation</td>
+      <td>Project Proposal</td>
+      <td>Brainstorm project ideas, define objectives, select datasets, and prepare development plans</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Projects/tree/main/1_proposal">Proposal</a>]</td>
     </tr>
     <tr>
       <td>7</td>
-      <td>Motion Detection</td>
-      <td>Implement motion detection</td>
+      <td>Project Development (1)</td>
+      <td>Implement data acquisition pipeline and collect required data</td>
+      <td>-</td>
     </tr>
     <tr>
       <td>8</td>
-      <td>Object Tracking</td>
-      <td>Track moving objects</td>
+      <td>Project Development (2)</td>
+      <td>Develop initial algorithm and prototype system</td>
+      <td>-</td>
     </tr>
     <tr>
       <td>9</td>
-      <td>Gesture Recognition</td>
-      <td>Detect simple gestures</td>
+      <td>Project Development (3)</td>
+      <td>Test prototype, analyze results, and improve implementation</td>
+      <td>-</td>
     </tr>
     <tr>
       <td>10</td>
-      <td>Event Camera Applications</td>
-      <td>Explore real-world examples</td>
+      <td>Progress Report</td>
+      <td>Present project progress, preliminary results, challenges, and future plans</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Projects/tree/main/2_progress">Progress</a>]</td>
     </tr>
     <tr>
       <td>11</td>
-      <td>Project Proposal</td>
-      <td>Design your own project</td>
+      <td>Project Development (4)</td>
+      <td>Continue implementation, optimize algorithms, and expand functionality</td>
+      <td>-</td>
     </tr>
     <tr>
       <td>12</td>
-      <td>Project Development</td>
-      <td>Implementation</td>
+      <td>Project Development (5)</td>
+      <td>Refine system, conduct experiments, and evaluate performance</td>
+      <td>-</td>
     </tr>
     <tr>
       <td>13</td>
-      <td>Project Development</td>
-      <td>Testing and refinement</td>
+      <td>Final Integration and Presentation Preparation</td>
+      <td>Complete final system, prepare demonstrations, slides, and documentation</td>
+      <td>-</td>
     </tr>
     <tr>
       <td>14</td>
-      <td>Project Development</td>
-      <td>Final integration</td>
+      <td>Final Presentation</td>
+      <td>Project demonstration, presentations, discussion, and course reflection</td>
+      <td>[<a href="https://github.com/EventSensorCourse/Projects/tree/main/3_final">Final</a>]</td>
     </tr>
   </tbody>
 </table>
