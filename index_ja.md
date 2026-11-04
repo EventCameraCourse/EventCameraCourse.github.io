@@ -13,10 +13,6 @@ title: イベントセンサコース
   </span>
 </div>
 
-<div style="text-align: center;">
-<img src="https://www.e3computing.org/assets/images/2026_first-dvs.gif" width="50%" alt="image">
-</div>
-
 ## 概要
 
 本コースでは、実践的な実験と自主的なプロジェクトを通して、イベントカメラの基礎を学びます。
