@@ -14,9 +14,6 @@ title: Event Sensor Course
 </div>
 
 
-<div style="text-align: center;">
-<img src="https://www.e3computing.org/assets/images/2026_first-dvs.gif" width="50%" alt="image">
-</div>
 
 ## Overview
 
@@ -25,6 +22,18 @@ self-directed projects. Students will learn how event cameras differ from conven
 based cameras and explore their unique capabilities in high-speed and low-latency vision
 applications. The course emphasizes experimentation and creative problem-solving rather than
 lectures.
+
+
+## Demo: Playing a Game with an Event Sensor
+
+A small game controlled by motion captured with the OpenMV X320 event camera. This is the kind of interactive project you can build in this course.
+
+<div class="demo-video">
+  <video controls muted loop playsinline preload="metadata">
+    <source src="{{ "assets/gameplay.mov" | relative_url }}" type="video/mp4">
+    Your browser does not support the video tag. <a href="{{ "assets/gameplay.mov" | relative_url }}">Download the video</a>.
+  </video>
+</div>
 
 
 ## Examples of Event sensor applications

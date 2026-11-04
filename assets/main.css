@@ -220,3 +220,15 @@ tr:hover {
   border: 0;
   display: block;
 }
+/* Gameplay demo video */
+.demo-video {
+  max-width: 800px;
+  margin: 0 auto 20px;
+}
+
+.demo-video video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  display: block;
+  background: #000;
+}

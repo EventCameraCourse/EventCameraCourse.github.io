@@ -25,6 +25,17 @@ title: イベントセンサコース
 
 本コースでは、講義中心ではなく、実験・試作・創造的な問題解決を重視します。
 
+## デモ：イベントセンサで遊ぶゲーム
+
+OpenMV X320 イベントカメラで捉えた動きを使って操作する小さなゲームです。本コースでは、このようなインタラクティブなプロジェクトを開発できます。
+
+<div class="demo-video">
+  <video controls muted loop playsinline preload="metadata">
+    <source src="{{ "assets/gameplay.mov" | relative_url }}" type="video/mp4">
+    お使いのブラウザは動画の再生に対応していません。<a href="{{ "assets/gameplay.mov" | relative_url }}">動画をダウンロード</a>
+  </video>
+</div>
+
 ---
 
 ## 重要なリンク
