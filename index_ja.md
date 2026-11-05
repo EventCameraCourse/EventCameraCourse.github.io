@@ -9,7 +9,7 @@ title: イベントセンサコース
   </a>
 
   <span style="display:inline;" class="headline-right">
-    <a href="index.html">🇬🇧</a>
+    <a href="{{ "/" | relative_url }}" title="English">🇬🇧 English</a>
   </span>
 </div>
 
@@ -29,6 +29,17 @@ OpenMV X320 イベントカメラで捉えた動きを使って操作する小�
   <video controls muted loop playsinline preload="metadata">
     <source src="{{ "assets/gameplay.mov" | relative_url }}" type="video/mp4">
     お使いのブラウザは動画の再生に対応していません。<a href="{{ "assets/gameplay.mov" | relative_url }}">動画をダウンロード</a>
+  </video>
+</div>
+
+## デモ：スパイキングニューラルネットワークによるスワイプジェスチャ認識
+
+OpenMV X320 イベントカメラのイベントデータを用いて、スパイキングニューラルネットワーク（SNN）でスワイプジェスチャを認識するデモです。
+
+<div class="demo-video">
+  <video controls muted loop playsinline preload="metadata">
+    <source src="{{ "assets/snn-swipe.mov" | relative_url }}" type="video/mp4">
+    お使いのブラウザは動画の再生に対応していません。<a href="{{ "assets/snn-swipe.mov" | relative_url }}">動画をダウンロード</a>
   </video>
 </div>
 

@@ -7,9 +7,9 @@ title: Event Sensor Course
     Event Sensor Course
   </a>
 
-  <!-- <span  style="display:inline; " class= "headline-right">
-  <a href="index_ja.html">🇯🇵</a>  
-  </span> -->
+  <span style="display:inline;" class="headline-right">
+    <a href="{{ "index_ja.html" | relative_url }}" title="日本語">🇯🇵 日本語</a>
+  </span>
 
 </div>
 
@@ -32,6 +32,18 @@ A small game controlled by motion captured with the OpenMV X320 event camera. Th
   <video controls muted loop playsinline preload="metadata">
     <source src="{{ "assets/gameplay.mov" | relative_url }}" type="video/mp4">
     Your browser does not support the video tag. <a href="{{ "assets/gameplay.mov" | relative_url }}">Download the video</a>.
+  </video>
+</div>
+
+
+## Demo: Swipe Gesture Recognition with a Spiking Neural Network
+
+Swipe gestures recognized by a spiking neural network (SNN) running on event data from the OpenMV X320 event camera.
+
+<div class="demo-video">
+  <video controls muted loop playsinline preload="metadata">
+    <source src="{{ "assets/snn-swipe.mov" | relative_url }}" type="video/mp4">
+    Your browser does not support the video tag. <a href="{{ "assets/snn-swipe.mov" | relative_url }}">Download the video</a>.
   </video>
 </div>
 
